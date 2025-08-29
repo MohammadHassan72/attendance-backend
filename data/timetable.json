@@ -1,0 +1,247 @@
+{
+  "Monday": [
+    {
+      "subject": "STQA",
+      "subCode": "410245(D)",
+      "time": "07:45 to 08:35",
+      "faculty": "Prof. Master Simmi",
+      "location": "Operating System Lab (141) B1"
+    },
+    {
+      "subject": "BT",
+      "subCode": "410243",
+      "time": "08:35 to 09:25",
+      "faculty": "Prof. Talha Ahmed",
+      "location": "Project Lab (139)"
+    },
+    {
+      "subject": "DAA-PR B1",
+      "subCode": "410241(P)",
+      "time": "09:25 to 10:15",
+      "faculty": "Prof. Mohammad Asad",
+      "location": "Project Lab (139)"
+    },
+    {
+      "subject": "CSDF-PR B2",
+      "subCode": "410244(P)",
+      "time": "10:30 to 11:20",
+      "faculty": "Prof. Sameen Jalib",
+      "location": "Network Lab (119) B2"
+    },
+    {
+      "subject": "DAA",
+      "subCode": "410241",
+      "time": "11:20 to 12:10",
+      "faculty": "Prof. Mohammad Asad",
+      "location": "Project Lab (139)"
+    },
+    {
+      "subject": "ML",
+      "subCode": "410242",
+      "time": "12:10 to 01:00",
+      "faculty": "Prof. Siraj Ahmed",
+      "location": "Software Testing Lab (119)"
+    }
+  ],
+  "Tuesday": [
+    {
+      "subject": "DAA",
+      "subCode": "410241",
+      "time": "07:45 to 08:35",
+      "faculty": "Prof. Mohammad Asad",
+      "location": "Project Lab (139)"
+    },
+    {
+      "subject": "STQA",
+      "subCode": "410245(D)",
+      "time": "08:35 to 09:25",
+      "faculty": "Prof. Master Simmi",
+      "location": "Operating System Lab (141)"
+    },
+    {
+      "subject": "BT",
+      "subCode": "410243",
+      "time": "09:25 to 10:15",
+      "faculty": "Prof. Talha Ahmed",
+      "location": "Project Lab (139)"
+    },
+    {
+      "subject": "DAA",
+      "subCode": "410241",
+      "time": "10:30 to 11:20",
+      "faculty": "Prof. Mohammad Asad",
+      "location": "Project Lab (139)"
+    },
+    {
+      "subject": "ML",
+      "subCode": "410242",
+      "time": "11:20 to 12:10",
+      "faculty": "Prof. Siraj Ahmed",
+      "location": "Software Testing Lab (119)"
+    },
+    {
+      "subject": "CSDF",
+      "subCode": "410244(C)",
+      "time": "12:10 to 01:00",
+      "faculty": "Prof. Sameen Jalib",
+      "location": "Operating System Lab (141)"
+    }
+  ],
+  "Wednesday": [
+    {
+      "subject": "BT-PR B1",
+      "subCode": "410243(P)",
+      "time": "07:45 to 08:35",
+      "faculty": "Prof. Talha Ahmed",
+      "location": ""
+    },
+    {
+      "subject": "ML-PR B2",
+      "subCode": "410242(P)",
+      "time": "08:35 to 09:25",
+      "faculty": "Prof. Siraj Ahmed",
+      "location": ""
+    },
+    {
+      "subject": "BT",
+      "subCode": "410243",
+      "time": "09:25 to 10:15",
+      "faculty": "Prof. Talha Ahmed",
+      "location": ""
+    },
+    {
+      "subject": "DAA",
+      "subCode": "410241",
+      "time": "10:30 to 11:20",
+      "faculty": "Prof. Mohammad Asad",
+      "location": ""
+    },
+    {
+      "subject": "CSDF-PR B1",
+      "subCode": "410244(P)",
+      "time": "11:20 to 12:10",
+      "faculty": "Prof. Sameen Jalib",
+      "location": "Operating System Lab (141) B1"
+    },
+    {
+      "subject": "STQA-PR B2",
+      "subCode": "410245(P)",
+      "time": "12:10 to 01:00",
+      "faculty": "Prof. Master Simmi",
+      "location": "Network Lab (119) B2"
+    }
+  ],
+  "Thursday": [
+    {
+      "subject": "DAA",
+      "subCode": "410241",
+      "time": "07:45 to 08:35",
+      "faculty": "Prof. Mohammad Asad",
+      "location": ""
+    },
+    {
+      "subject": "BT",
+      "subCode": "410243",
+      "time": "08:35 to 09:25",
+      "faculty": "Prof. Talha Ahmed",
+      "location": ""
+    },
+    {
+      "subject": "CSDF",
+      "subCode": "410244(C)",
+      "time": "09:25 to 10:15",
+      "faculty": "Prof. Sameen Jalib",
+      "location": ""
+    },
+    {
+      "subject": "ML",
+      "subCode": "410242",
+      "time": "10:30 to 11:20",
+      "faculty": "Prof. Siraj Ahmed",
+      "location": ""
+    },
+    {
+      "subject": "PWS-I: Project Work Stage I",
+      "subCode": "410248",
+      "time": "11:20 to 01:00",
+      "faculty": "Dr. MD Salman Baig",
+      "location": "Class Room No 152",
+      "isTwoHour": true
+    }
+  ],
+  "Friday": [
+    {
+      "subject": "ML",
+      "subCode": "410242",
+      "time": "07:45 to 08:35",
+      "faculty": "Prof. Siraj Ahmed",
+      "location": "Software Testing Lab (119)"
+    },
+    {
+      "subject": "CSDF",
+      "subCode": "410244(C)",
+      "time": "08:35 to 09:25",
+      "faculty": "Prof. Sameen Jalib",
+      "location": "Operating System Lab (141)"
+    },
+    {
+      "subject": "STQA",
+      "subCode": "410245(D)",
+      "time": "09:25 to 10:15",
+      "faculty": "Prof. Master Simmi",
+      "location": ""
+    },
+    {
+      "subject": "AC-7: Audit Course",
+      "subCode": "410249",
+      "time": "10:30 to 11:20",
+      "faculty": "Prof. Siraj Ahmed",
+      "location": ""
+    },
+    {
+      "subject": "STQA",
+      "subCode": "410245(D)",
+      "time": "11:20 to 12:10",
+      "faculty": "Prof. Master Simmi",
+      "location": ""
+    }
+  ],
+  "Saturday": [
+    {
+      "subject": "ML-PR B1",
+      "subCode": "410242(P)",
+      "time": "07:45 to 09:25",
+      "faculty": "Prof. Siraj Ahmed",
+      "location": "Software Testing Lab (119)",
+      "isTwoHour": true
+    },
+    {
+      "subject": "BT-PR B2",
+      "subCode": "410243(P)",
+      "time": "09:25 to 10:15",
+      "faculty": "Prof. Talha Ahmed",
+      "location": ""
+    },
+    {
+      "subject": "BT",
+      "subCode": "410243",
+      "time": "11:20 to 12:10",
+      "faculty": "Prof. Talha Ahmed",
+      "location": ""
+    },
+    {
+      "subject": "CSDF",
+      "subCode": "410244(C)",
+      "time": "12:10 to 01:00",
+      "faculty": "Prof. Sameen Jalib",
+      "location": "Operating System Lab (141)"
+    },
+    {
+      "subject": "Mentoring/Library",
+      "subCode": "",
+      "time": "01:00 to 01:50",
+      "faculty": "",
+      "location": ""
+    }
+  ]
+}
